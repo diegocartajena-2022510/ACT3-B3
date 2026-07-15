@@ -1,0 +1,52 @@
+[
+  {
+    "id": 6,
+    "nombre": "Carlos",
+    "apellido": "Mendoza",
+    "telefono": 50252147896,
+    "edad": 31,
+    "dpi": 1987543210101,
+    "estado": "ACTIVO",
+    "categoria": "VIP"
+  },
+  {
+    "id": 7,
+    "nombre": "Glenda",
+    "apellido": "Palacios",
+    "telefono": 50241253698,
+    "edad": 45,
+    "dpi": 2456123450101,
+    "estado": "ACTIVO",
+    "categoria": "MAYORISTA"
+  },
+  {
+    "id": 8,
+    "nombre": "Fernando",
+    "apellido": "Chajón",
+    "telefono": 50233658974,
+    "edad": 22,
+    "dpi": 3021456980101,
+    "estado": "INACTIVO",
+    "categoria": "REGULAR"
+  },
+  {
+    "id": 9,
+    "nombre": "Joseline",
+    "apellido": "Rodas",
+    "telefono": 50259874123,
+    "edad": 29,
+    "dpi": 1564789230101,
+    "estado": "ACTIVO",
+    "categoria": "REGULAR"
+  },
+  {
+    "id": 10,
+    "nombre": "Héctor",
+    "apellido": "Gramajo",
+    "telefono": 50247586912,
+    "edad": 61,
+    "dpi": 1024567890101,
+    "estado": "ACTIVO",
+    "categoria": "VIP"
+  }
+]
